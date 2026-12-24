@@ -1,4 +1,4 @@
-![OrchFlow Studio](./assets/orchflow-og-banner-1200x630.png)
+![OrchFlow Studio — Deterministic B2B AI Systems & Product Motion](./assets/orchflow-github-banner.png)
 
 # Muhammad Irsyad Aulia — Founder, OrchFlow Studio
 
